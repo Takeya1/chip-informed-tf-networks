@@ -1,0 +1,21 @@
+# environments and caches
+biot-env/
+__pycache__/
+*.pyc
+.DS_Store
+
+# downloaded data and generated outputs
+chipatlas_cache/
+testdata/
+results/
+results_ext/
+*.h5ad
+*.log
+
+# the paper itself and its layout script
+paper/paper.*
+paper/figures/
+paper/build.py
+
+# Word lock files
+~$*

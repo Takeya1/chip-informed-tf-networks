@@ -1,0 +1,7 @@
+decoupler>=2.1
+anndata
+numpy
+pandas
+scipy
+matplotlib
+requests
